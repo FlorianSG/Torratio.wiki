@@ -21,6 +21,7 @@ On the terminal, type:
 - On **macOS** or **Linux**: `sudo python3 -m pip install https://github.com/FlorianSG/Torratio/archive/refs/heads/main.tar.gz`.
 
 Your done!
+Go check out the configuration in [wiki/Setting-Up][1]
 
 
 # For the Nerds
@@ -84,3 +85,5 @@ sudo userdel -r torratio
 ```
 
 Done!
+
+[1]: https://github.com/FlorianSG/Torratio/wiki/Setting-Up
