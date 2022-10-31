@@ -20,8 +20,8 @@ On the terminal, type:
 - On **Windows**: `py -m pip install https://github.com/FlorianSG/Torratio/archive/refs/heads/main.tar.gz`.
 - On **macOS** or **Linux**: `sudo python3 -m pip install https://github.com/FlorianSG/Torratio/archive/refs/heads/main.tar.gz`.
 
-Your done!
-Go check out the configuration in [wiki/Setting-Up][1]
+You're done here!
+Go check the configuration in [wiki/Setting-Up][1].
 
 
 # For the Nerds
