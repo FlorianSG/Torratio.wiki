@@ -21,7 +21,7 @@ On the terminal, type:
 - On **macOS** or **Linux**: `sudo python3 -m pip install https://github.com/FlorianSG/Torratio/archive/refs/heads/main.tar.gz`.
 
 You're done here!
-Go check the configuration in [wiki/Setting-Up][1].
+Go check the configuration of your BitTorrent client in [wiki/Setting-Up][1].
 
 
 # For the Nerds
