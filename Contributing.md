@@ -1,5 +1,3 @@
-# Contributing
-
 Feel free to improve this software!
 
 ## Houston, we found a Bug!
