@@ -12,7 +12,7 @@ If you don't have **Python 3**, go to <https://wiki.python.org/moin/BeginnersGui
 
 ## Installing Torratio
 
-Open your terminal:
+Open a terminal:
 - On **Windows**, both *Command Prompt*, *PowerShell* and *Terminal* are fine. You must run it with privileges (right-click > *Run as Administrator*).
 - On **macOS**, search for "Terminal" in the *Launchpad*.
 
