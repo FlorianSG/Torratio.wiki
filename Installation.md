@@ -60,7 +60,7 @@ TimeoutStopSec=10
 WantedBy=multi-user.target
 ```
 
-Save (`ctrl-o`) and exit (`ctrl-x`).
+Save and exit.
 
 Then:
 
