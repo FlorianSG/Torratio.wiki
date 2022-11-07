@@ -50,7 +50,7 @@ Copy-paste the following service unit definition:
 {
 	"listen_port": 8080,
 	"log_level": "INFO",
-	"log_filename": "/var/log/torratio.log",
+	"log_filename": "/var/log/torratio.log"
 }
 ```
 
