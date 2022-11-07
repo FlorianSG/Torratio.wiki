@@ -36,8 +36,29 @@ Enter the following commands:
 
 ```sh
 sudo useradd -r -M -d /nonexistent -s /sbin/nologin torratio
+sudo mkdir /etc/torratio
+sudo touch /etc/torratio/default.json
 sudo touch /var/log/torratio.log
+sudo chown torratio /etc/torratio/default.json
 sudo chown torratio /var/log/torratio.log
+sudo nano /etc/torratio/default.json
+```
+
+Copy-paste the following service unit definition:
+
+```json
+{
+	"listen_port": 8080,
+	"log_level": "INFO",
+	"log_filename": "/var/log/torratio.log",
+}
+```
+
+Save and exit.
+
+Then:
+
+```sh
 sudo nano /etc/systemd/system/torratio.service
 ```
 
@@ -51,7 +72,7 @@ After=network.target
 [Service]
 User=torratio
 Type=simple
-ExecStart=torratio --log-filename /var/log/torratio.log
+ExecStart=torratio -c /etc/torratio/default.json
 ExecStop=kill -s INT $MAINPID
 Restart=on-failure
 TimeoutStopSec=10
@@ -80,6 +101,7 @@ Enter the following commands:
 sudo systemctl stop torratio.service
 sudo systemctl disable torratio.service
 sudo rm -f /etc/systemd/system/torratio.service
+sudo rm -rf /etc/torratio
 sudo rm -f /var/log/torratio.log
 sudo userdel -r torratio
 ```
